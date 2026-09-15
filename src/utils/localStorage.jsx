@@ -1,8 +1,15 @@
 const employees = [
     {
         "id": 1,
+        "firstName": "Rashi",
         "email": "employee1@gmail.com",
         "password": "123",
+        "taskNumber": {
+            "active": 2,
+            "newTask": 1,
+            "completed": 2,
+            "failed": 1
+        },
         "tasks": [
             {
                 "active": true,
@@ -59,8 +66,15 @@ const employees = [
 
     {
         "id": 2,
+        "firstName": "Siddhant",
         "email": "employee2@gmail.com",
         "password": "123",
+        "taskNumber": {
+            "active": 2,
+            "newTask": 1,
+            "completed": 2,
+            "failed": 1
+        },
         "tasks": [
             {
                 "active": true,
@@ -117,8 +131,15 @@ const employees = [
 
     {
         "id": 3,
+        "firstName": "Suhani",
         "email": "employee3@gmail.com",
         "password": "123",
+        "taskNumber": {
+            "active": 3,
+            "newTask": 1,
+            "completed": 2,
+            "failed": 0
+        },
         "tasks": [
             {
                 "active": true,
@@ -175,8 +196,15 @@ const employees = [
 
     {
         "id": 4,
+        "firstName": "Sunny",
         "email": "employee4@gmail.com",
         "password": "123",
+        "taskNumber": {
+            "active": 2,
+            "newTask": 1,
+            "completed": 2,
+            "failed": 1
+        },
         "tasks": [
             {
                 "active": true,
@@ -233,8 +261,15 @@ const employees = [
 
     {
         "id": 5,
+        "firstName": "Tanishq",
         "email": "employee5@gmail.com",
         "password": "123",
+        "taskNumber": {
+            "active": 2,
+            "newTask": 1,
+            "completed": 2,
+            "failed": 1
+        },
         "tasks": [
             {
                 "active": true,
