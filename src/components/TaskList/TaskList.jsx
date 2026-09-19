@@ -17,10 +17,10 @@ const TaskList = ({ data, updateTaskStatus }) => {
                     return <NewTask key={idx} data={elem} updateTaskStatus={updateTaskStatus} />
                 }
                 if (elem.completed) {
-                    return <CompleteTask key={idx} data={elem} />
+                    return <CompleteTask key={idx} data={elem} updateTaskStatus={updateTaskStatus} />
                 }
                 if (elem.failed) {
-                    return <FailedTask key={idx} data={elem} />
+                    return <FailedTask key={idx} data={elem} updateTaskStatus={updateTaskStatus} />
                 }
                 return null
             })}

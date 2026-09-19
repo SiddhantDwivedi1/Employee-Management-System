@@ -1,6 +1,6 @@
 import React from 'react'
 
-const FailedTask = ({ data }) => {
+const FailedTask = ({ data, updateTaskStatus }) => {
     return (
         <div className='shrink-0 h-full w-75 p-5 bg-yellow-400 rounded-xl '>
             <div className='flex justify-between items-center'>
@@ -13,6 +13,9 @@ const FailedTask = ({ data }) => {
             </p>
             <div className='mt-2'>
                 <button className='w-full bg-blue-500 rounded-sm cursor-pointer'>Failed</button>
+            </div>
+            <div className='mt-2'>
+                <button onClick={() => updateTaskStatus(data.taskTitle, { active: true })} className='w-full bg-gray-600 text-white text-sm py-1 rounded-sm cursor-pointer'>Move to Active</button>
             </div>
         </div>
     )
