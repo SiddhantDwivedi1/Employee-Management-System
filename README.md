@@ -4,7 +4,7 @@ A role-based task management web app where an admin can create and assign tasks 
 
 ## 🚀 Live Demo
 
-employee-management-system-red-mu.vercel.app
+[View Live Demo](https://employee-management-system-red-mu.vercel.app)
 
 ## ✨ Features
 
